@@ -1,0 +1,14 @@
+D:\Maria Eduarda - DDS\Avaliação\Questão 9\Questão 9\obj\Debug\net8.0\Questão 9.GeneratedMSBuildEditorConfig.editorconfig
+D:\Maria Eduarda - DDS\Avaliação\Questão 9\Questão 9\obj\Debug\net8.0\Questão 9.AssemblyInfoInputs.cache
+D:\Maria Eduarda - DDS\Avaliação\Questão 9\Questão 9\obj\Debug\net8.0\Questão 9.AssemblyInfo.cs
+D:\Maria Eduarda - DDS\Avaliação\Questão 9\Questão 9\obj\Debug\net8.0\Questão 9.csproj.CoreCompileInputs.cache
+D:\Maria Eduarda - DDS\Avaliação\Questão 9\Questão 9\bin\Debug\net8.0\Questão 9.exe
+D:\Maria Eduarda - DDS\Avaliação\Questão 9\Questão 9\bin\Debug\net8.0\Questão 9.deps.json
+D:\Maria Eduarda - DDS\Avaliação\Questão 9\Questão 9\bin\Debug\net8.0\Questão 9.runtimeconfig.json
+D:\Maria Eduarda - DDS\Avaliação\Questão 9\Questão 9\bin\Debug\net8.0\Questão 9.dll
+D:\Maria Eduarda - DDS\Avaliação\Questão 9\Questão 9\bin\Debug\net8.0\Questão 9.pdb
+D:\Maria Eduarda - DDS\Avaliação\Questão 9\Questão 9\obj\Debug\net8.0\Questão 9.dll
+D:\Maria Eduarda - DDS\Avaliação\Questão 9\Questão 9\obj\Debug\net8.0\refint\Questão 9.dll
+D:\Maria Eduarda - DDS\Avaliação\Questão 9\Questão 9\obj\Debug\net8.0\Questão 9.pdb
+D:\Maria Eduarda - DDS\Avaliação\Questão 9\Questão 9\obj\Debug\net8.0\Questão 9.genruntimeconfig.cache
+D:\Maria Eduarda - DDS\Avaliação\Questão 9\Questão 9\obj\Debug\net8.0\ref\Questão 9.dll

@@ -1,0 +1,4 @@
+D:\Maria Eduarda - DDS\Avaliação\Questão 6\Questão 6\obj\Debug\net8.0\Questão 6.GeneratedMSBuildEditorConfig.editorconfig
+D:\Maria Eduarda - DDS\Avaliação\Questão 6\Questão 6\obj\Debug\net8.0\Questão 6.AssemblyInfoInputs.cache
+D:\Maria Eduarda - DDS\Avaliação\Questão 6\Questão 6\obj\Debug\net8.0\Questão 6.AssemblyInfo.cs
+D:\Maria Eduarda - DDS\Avaliação\Questão 6\Questão 6\obj\Debug\net8.0\Questão 6.csproj.CoreCompileInputs.cache
